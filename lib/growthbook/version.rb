@@ -2,5 +2,5 @@
 
 module Growthbook
   # The released version of this gem
-  VERSION = '2.1.2'
+  VERSION = '3.0.0'
 end
